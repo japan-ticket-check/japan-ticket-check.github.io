@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Japan Ticket &amp; Booking Checker — Free 3-Step Guide for Overseas Visitors</title>
+<meta name="description" content="Can you book Japan tickets from overseas? Pick what you want to book, your phone and payment situation, and in 30 seconds see where Japanese booking sites block foreign visitors — and the official routes that work. Free, no sign-up, checked December 2026.">
+<meta property="og:title" content="Japan Ticket &amp; Booking Checker — Free 3-Step Guide for Overseas Visitors">
+<meta property="og:description" content="Where Japan's ticket & booking sites block overseas visitors — and the official routes that actually work. 3 steps, 30 seconds, free.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Japan Ticket &amp; Booking Checker">
+<meta name="theme-color" content="#152b54">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%AB%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#f6f2e9;
+  --bg-2:#ece4d4;
+  --card:#ffffff;
+  --card-2:#faf7f0;
+  --ink:#1c2333;
+  --ink-2:#5a6377;
+  --line:#e0d8c6;
+  --accent:#1e3a6e;
+  --accent-2:#152b54;
+  --accent-soft:#e6edf8;
+  --red:#c8442d;
+  --red-soft:#fbe9e3;
+  --red-ink:#8d2a1a;
+  --gold:#e3a11f;
+  --gold-soft:#fbf1d6;
+  --gold-ink:#6f4a06;
+  --green:#1b7a59;
+  --green-soft:#e1f2ea;
+  --shadow:0 2px 4px rgba(21,43,84,.05),0 14px 34px rgba(21,43,84,.10);
+  --shadow-sm:0 1px 2px rgba(21,43,84,.06),0 6px 16px rgba(21,43,84,.07);
+  --radius:20px;
+  --radius-sm:14px;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Liberation Sans","Noto Sans",sans-serif;
+  --num:"SF Pro Display","Helvetica Neue",Arial,"Liberation Sans",sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#101624; --bg-2:#1a2236; --card:#161e30; --card-2:#1c263c;
+    --ink:#edf1fa; --ink-2:#a5b0c7; --line:#2c3852;
+    --accent:#7fa6ee; --accent-2:#4b78d1; --accent-soft:#1b2a4a;
+    --red:#ff8a72; --red-soft:#3b1c16; --red-ink:#ffb4a3;
+    --gold:#f0b84a; --gold-soft:#3a2c0e; --gold-ink:#f6d07e;
+    --green:#5ed3a8; --green-soft:#123528;
+    --shadow:0 2px 4px rgba(0,0,0,.3),0 14px 34px rgba(0,0,0,.35);
+    --shadow-sm:0 1px 2px rgba(0,0,0,.3),0 6px 16px rgba(0,0,0,.3);
+  }
+}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none !important}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);
+  line-height:1.65;font-size:15px;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+img{max-width:100%;height:auto}
+button{font-family:inherit;color:inherit}
+a{color:var(--accent)}
+.wrap{width:100%;max-width:680px;margin:0 auto;padding:0 16px}
+section[id],div[id]{scroll-margin-top:64px}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:9px 14px;background:rgba(246,242,233,.92);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+@media (prefers-color-scheme: dark){ .site-header{background:rgba(16,22,36,.92)} }
+.brand{display:flex;align-items:center;gap:7px;font-weight:800;font-size:15px;letter-spacing:.01em;color:var(--ink);text-decoration:none}
+.brand .dot{width:26px;height:26px;border-radius:8px;display:grid;place-items:center;background:linear-gradient(150deg,var(--accent),var(--accent-2));color:#fff;font-size:14px;flex:none}
+.header-cta{
+  flex:none;font-size:12.5px;font-weight:700;color:#fff;text-decoration:none;
+  background:var(--accent);padding:7px 13px;border-radius:999px;letter-spacing:.02em;
+}
+@media (prefers-color-scheme: dark){ .header-cta{color:#0d1630} }
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#f3f6fd;text-align:center;
+  padding:36px 16px 44px;
+  background:
+    radial-gradient(circle at 88% 6%, rgba(227,161,31,.30) 0 78px, transparent 80px),
+    radial-gradient(circle at 5% 94%, rgba(216,69,45,.35) 0 96px, transparent 98px),
+    linear-gradient(155deg,#12224a 0%,#1e3a6e 55%,#172f5c 100%);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background-image:radial-gradient(rgba(255,255,255,.13) 1px, transparent 1.3px);
+  background-size:18px 18px;
+}
+.hero > *{position:relative;z-index:1}
+.hero-kicker{
+  display:inline-block;margin:0 0 12px;padding:4px 13px;border-radius:999px;
+  font-size:11px;font-weight:800;letter-spacing:.1em;color:#ffe2a6;
+  background:rgba(255,255,255,.08);border:1px solid rgba(227,161,31,.5);
+}
+.hero-title{
+  margin:0;font-weight:900;line-height:1.22;letter-spacing:-.01em;
+  font-size:clamp(25px,7.4vw,40px);
+  text-shadow:0 2px 18px rgba(0,0,0,.25);
+}
+.hero-title span{color:#ffd988}
+.hero-lead{margin:14px auto 0;max-width:30em;font-size:14.5px;color:#d3dcf0}
+.hero-tags{list-style:none;display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin:18px 0 0;padding:0}
+.hero-tags li{font-size:12px;padding:5px 11px;border-radius:999px;background:rgba(255,255,255,.09);border:1px solid rgba(150,180,240,.35);color:#e9f0fd;letter-spacing:.01em}
+.hero-btn{
+  display:inline-block;margin-top:22px;padding:15px 32px;border-radius:999px;
+  background:linear-gradient(180deg,#ffc247,#eda414);color:#3a2500;font-weight:900;
+  font-size:16.5px;text-decoration:none;letter-spacing:.01em;
+  box-shadow:0 10px 24px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.5);
+}
+.hero-btn:active{transform:translateY(1px)}
+.hero-note{margin:14px 0 0;font-size:11px;letter-spacing:.02em;color:rgba(213,224,245,.82)}
+
+/* ---------- check / progress ---------- */
+.check-section{padding:18px 0 8px}
+.progress{
+  list-style:none;display:flex;gap:6px;margin:0 0 14px;padding:0;
+}
+.p-step{
+  flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;
+  min-height:54px;padding:6px 2px;border-radius:12px;border:1px solid var(--line);
+  background:var(--card);font-size:10px;font-weight:700;color:var(--ink-2);letter-spacing:0;
+  cursor:default;line-height:1.25;text-align:center;
+}
+.p-step .p-num{
+  width:20px;height:20px;border-radius:50%;display:grid;place-items:center;
+  background:var(--bg-2);font-size:11px;font-weight:800;color:var(--ink-2);
+}
+.p-step.is-current{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
+.p-step.is-current .p-num{background:var(--accent);color:#fff}
+@media (prefers-color-scheme: dark){ .p-step.is-current .p-num{color:#0d1630} }
+.p-step.is-done{color:var(--accent);cursor:pointer;border-color:var(--line)}
+.p-step.is-done .p-num{background:var(--accent);color:#fff}
+@media (prefers-color-scheme: dark){ .p-step.is-done .p-num{color:#0d1630} }
+
+/* ---------- panel ---------- */
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:20px 16px 18px;margin-bottom:14px;
+}
+.step-kicker{margin:0 0 4px;font-size:12px;font-weight:800;color:var(--accent);letter-spacing:.14em}
+.step-title{margin:0 0 8px;font-size:20px;font-weight:800;line-height:1.35;letter-spacing:-.01em}
+.step-help{margin:0 0 14px;font-size:13.5px;color:var(--ink-2)}
+
+/* options */
+.opt-list{display:flex;flex-direction:column;gap:10px}
+.opt-btn{
+  width:100%;display:flex;align-items:center;gap:12px;text-align:left;
+  padding:13px 12px;border-radius:var(--radius-sm);border:1.5px solid var(--line);
+  background:var(--card-2);cursor:pointer;transition:border-color .15s,background .15s,transform .08s;
+  min-height:64px;
+}
+.opt-btn:active{transform:scale(.99)}
+.opt-btn[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft);box-shadow:0 0 0 2px rgba(30,58,110,.18)}
+.opt-icon{flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:21px;background:var(--accent-soft)}
+.opt-body{flex:1;display:flex;flex-direction:column;gap:1px;min-width:0}
+.opt-title{font-size:15px;font-weight:800;line-height:1.35}
+.opt-desc{font-size:12px;color:var(--ink-2);line-height:1.4}
+.opt-check{flex:none;font-size:20px;color:var(--ink-2);font-weight:700}
+.opt-btn[aria-pressed="true"] .opt-check{color:var(--accent)}
+
+.step-nav{display:flex;gap:8px;margin-top:16px}
+.btn-back{
+  flex:none;padding:13px 12px;border-radius:12px;border:1px solid var(--line);
+  background:var(--card);font-size:12.5px;font-weight:700;color:var(--ink-2);cursor:pointer;
+}
+.btn-ghost{
+  flex:1;min-height:48px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);
+  background:var(--card);font-size:13.5px;font-weight:800;color:var(--accent);cursor:pointer;
+}
+
+/* ---------- result ---------- */
+.result-panel{padding:0;background:transparent;border:none;box-shadow:none}
+.result-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:18px 16px 16px;
+}
+.result-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.result-kicker{font-size:12px;font-weight:800;letter-spacing:.14em;color:var(--accent)}
+.result-type{
+  display:inline-block;padding:4px 11px;border-radius:999px;font-size:11.5px;font-weight:800;
+  background:var(--gold-soft);color:var(--gold-ink);border:1px solid rgba(227,161,31,.45);
+}
+.result-type.is-low{background:var(--green-soft);color:var(--green);border-color:rgba(27,122,89,.35)}
+.result-type.is-high{background:var(--red-soft);color:var(--red-ink);border-color:rgba(200,68,45,.35)}
+.result-answers{
+  margin:0 0 8px;font-size:12px;font-weight:700;color:var(--ink-2);
+  padding:7px 10px;border-radius:10px;background:var(--card-2);border:1px solid var(--line);line-height:1.5;
+}
+.result-lead{margin:0 0 4px;font-size:14px;color:var(--ink);line-height:1.6}
+
+.block-card{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--red);
+  border-radius:var(--radius-sm);box-shadow:var(--shadow-sm);padding:14px 14px 12px;margin-top:12px;
+}
+.block-card h3{margin:0 0 8px;font-size:16px;font-weight:900;letter-spacing:-.01em}
+.block-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.block-list li{
+  position:relative;padding-left:22px;font-size:13px;line-height:1.55;color:var(--ink);
+}
+.block-list li::before{content:"✕";position:absolute;left:2px;top:1px;color:var(--red);font-weight:900;font-size:12px}
+.block-list strong{font-weight:800}
+
+.routes-block{margin-top:16px}
+.routes-block > h3{margin:0 0 4px;font-size:18px;font-weight:900;letter-spacing:-.01em}
+.routes-hint{margin:0 0 10px;font-size:12px;color:var(--ink-2)}
+.route-list{display:flex;flex-direction:column;gap:12px}
+.route-card{
+  background:var(--card);border:1.5px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow-sm);padding:14px 14px 13px;
+}
+.route-card.is-top{border-color:var(--accent);box-shadow:0 0 0 2px rgba(30,58,110,.14),var(--shadow-sm)}
+.route-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:4px}
+.route-name{margin:0;font-size:17px;font-weight:900;letter-spacing:-.01em;line-height:1.3}
+.route-badge{
+  display:inline-block;padding:2px 8px;border-radius:999px;font-size:10.5px;font-weight:800;
+  background:var(--green-soft);color:var(--green);border:1px solid rgba(27,122,89,.3);white-space:nowrap;
+}
+.route-badge.is-ok{border-color:rgba(27,122,89,.3)}
+.route-badge.is-official{background:var(--accent-soft);color:var(--accent);border-color:rgba(30,58,110,.3)}
+.route-badge.is-check{background:var(--gold-soft);color:var(--gold-ink);border-color:rgba(227,161,31,.4)}
+.route-badge.is-restricted{background:var(--red-soft);color:var(--red-ink);border-color:rgba(200,68,45,.3)}
+.route-desc{margin:0 0 8px;font-size:12.5px;color:var(--ink-2);line-height:1.6}
+.route-points{list-style:none;margin:0 0 10px;padding:0;display:flex;flex-direction:column;gap:4px}
+.route-points li{position:relative;padding-left:19px;font-size:12.5px;line-height:1.55;color:var(--ink)}
+.route-points li::before{content:"✓";position:absolute;left:0;top:0;color:var(--green);font-weight:900;font-size:12px}
+.route-cta{
+  display:flex;align-items:center;justify-content:center;min-height:50px;width:100%;
+  padding:10px 12px;border-radius:13px;background:linear-gradient(180deg,#ffc247,#eda414);color:#3a2500;
+  font-size:13.5px;font-weight:900;text-decoration:none;letter-spacing:.01em;line-height:1.4;text-align:center;
+  box-shadow:0 6px 14px rgba(190,120,10,.24);
+}
+.route-cta:active{transform:translateY(1px)}
+.route-url{margin:6px 0 0;font-size:11px;color:var(--ink-2);text-align:center;word-break:break-all}
+
+.phone-card{
+  background:var(--card);border:1.5px solid var(--line);border-left:4px solid var(--gold);
+  border-radius:var(--radius);box-shadow:var(--shadow-sm);padding:14px 14px 13px;margin-top:16px;
+}
+.phone-card h3{margin:0 0 3px;font-size:16.5px;font-weight:900;letter-spacing:-.01em}
+.phone-card .route-badge{margin-bottom:6px}
+.phone-card .note{margin:8px 0 0;font-size:11.5px;color:var(--ink-2);line-height:1.6}
+
+.resale-card{
+  background:var(--red-soft);border:1px solid rgba(200,68,45,.3);border-radius:var(--radius-sm);
+  padding:12px 14px;margin-top:14px;
+}
+.resale-card h3{margin:0 0 4px;font-size:14px;font-weight:900;color:var(--red-ink)}
+.resale-card p{margin:0;font-size:12.5px;color:var(--ink);line-height:1.6}
+
+.result-actions{display:flex;gap:8px;margin-top:14px}
+.result-note{margin:12px 0 0;font-size:11px;color:var(--ink-2);line-height:1.6}
+
+/* ---------- tips / faq / about ---------- */
+.section-block{padding:20px 0 4px}
+.section-title{margin:0 0 10px;font-size:19px;font-weight:900;letter-spacing:-.01em}
+.tip-list{display:flex;flex-direction:column;gap:10px}
+.tip-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-sm);padding:13px 14px;box-shadow:var(--shadow-sm)}
+.tip-card h3{margin:0 0 3px;font-size:14.5px;font-weight:800}
+.tip-card p{margin:0;font-size:12.5px;color:var(--ink-2);line-height:1.65}
+.tip-num{display:inline-block;margin-right:6px;width:22px;height:22px;border-radius:50%;background:var(--accent);color:#fff;text-align:center;line-height:22px;font-size:12px;font-weight:800}
+@media (prefers-color-scheme: dark){ .tip-num{color:#0d1630} }
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-sm);padding:11px 13px;margin-bottom:8px}
+.faq summary{font-size:13.5px;font-weight:800;cursor:pointer;line-height:1.5}
+.faq details p{margin:8px 0 0;font-size:12.5px;color:var(--ink-2);line-height:1.7}
+.about-table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}
+.about-table th,.about-table td{border:1px solid var(--line);padding:7px 8px;text-align:left;line-height:1.5;vertical-align:top}
+.about-table th{background:var(--card-2);font-weight:800;white-space:nowrap}
+.about-note{margin:10px 0 0;font-size:11.5px;color:var(--ink-2);line-height:1.65}
+
+/* ---------- footer ---------- */
+.site-footer{margin-top:24px;padding:20px 16px 30px;border-top:1px solid var(--line);background:var(--card-2);text-align:center;font-size:11.5px;color:var(--ink-2);line-height:1.7}
+.site-footer p{margin:0 0 6px}
+.site-footer .foot-brand{font-weight:800;font-size:13px;color:var(--ink)}
+@media (max-width:400px){
+  .p-step{font-size:9.5px}
+  .hero{padding:30px 14px 38px}
+  .panel{padding:18px 13px 16px}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="site-header">
+  <a class="brand" href="#top"><span class="dot">🎫</span>Japan Ticket Checker</a>
+  <a class="header-cta" href="#check">Check now</a>
+</header>
+
+<main>
+<section class="hero">
+  <p class="hero-kicker">FREE · 3 STEPS · 30 SECONDS · NO SIGN-UP</p>
+  <h1 class="hero-title">Can you book Japan tickets <span>from overseas?</span></h1>
+  <p class="hero-lead">Pick what you want to book, your phone and payment situation. In 30 seconds you'll see where Japanese booking sites block overseas visitors — and the official routes that actually work.</p>
+  <ul class="hero-tags">
+    <li>🎤 Concerts</li>
+    <li>🎢 Theme parks</li>
+    <li>🥋 Sumo &amp; sports</li>
+    <li>🍽️ Restaurants</li>
+  </ul>
+  <a class="hero-btn" href="#check">Start the free check →</a>
+  <p class="hero-note">Checked against official sources · December 2026</p>
+</section>
+
+<section id="check" class="check-section">
+  <div class="wrap">
+
+    <ol class="progress" id="progress" aria-label="Progress">
+      <li class="p-step is-current" data-step="1"><span class="p-num">1</span><span class="p-txt">What to book</span></li>
+      <li class="p-step" data-step="2"><span class="p-num">2</span><span class="p-txt">Phone number</span></li>
+      <li class="p-step" data-step="3"><span class="p-num">3</span><span class="p-txt">Payment</span></li>
+      <li class="p-step" data-step="4"><span class="p-num">✓</span><span class="p-txt">Your routes</span></li>
+    </ol>
+
+    <!-- STEP 1 -->
+    <div class="panel" id="panel1">
+      <p class="step-kicker">STEP 1 / 3</p>
+      <h2 class="step-title">What do you want to book?</h2>
+      <p class="step-help">Tap the closest option — you'll move to the next step automatically.</p>
+      <div class="opt-list" id="typeOpts" role="group" aria-label="What do you want to book?">
+        <button type="button" class="opt-btn" data-type="concert" aria-pressed="false">
+          <span class="opt-icon">🎤</span>
+          <span class="opt-body"><span class="opt-title">Concerts &amp; live shows</span><span class="opt-desc">Concerts, idol events, music festivals, theatre</span></span>
+          <span class="opt-check">›</span>
+        </button>
+        <button type="button" class="opt-btn" data-type="park" aria-pressed="false">
+          <span class="opt-icon">🎢</span>
+          <span class="opt-body"><span class="opt-title">Theme parks &amp; museums</span><span class="opt-desc">PokéPark KANTO, USJ, exhibitions, museums</span></span>
+          <span class="opt-check">›</span>
+        </button>
+        <button type="button" class="opt-btn" data-type="sport" aria-pressed="false">
+          <span class="opt-icon">🥋</span>
+          <span class="opt-body"><span class="opt-title">Sumo &amp; sports</span><span class="opt-desc">Grand Sumo tournaments, J.League football, baseball</span></span>
+          <span class="opt-check">›</span>
+        </button>
+        <button type="button" class="opt-btn" data-type="restaurant" aria-pressed="false">
+          <span class="opt-icon">🍽️</span>
+          <span class="opt-body"><span class="opt-title">Restaurants</span><span class="opt-desc">Tabelog bookings, popular dine-in spots</span></span>
+          <span class="opt-check">›</span>
+        </button>
+        <button type="button" class="opt-btn" data-type="multiple" aria-pressed="false">
+          <span class="opt-icon">🎒</span>
+          <span class="opt-body"><span class="opt-title">Multiple / not sure</span><span class="opt-desc">A bit of everything — show me the main routes</span></span>
+          <span class="opt-check">›</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- STEP 2 -->
+    <div class="panel" id="panel2" hidden>
+      <p class="step-kicker">STEP 2 / 3</p>
+      <h2 class="step-title">Do you have a Japanese mobile number?</h2>
+      <p class="step-help">A number starting with 070 / 080 / 090 — the kind that can receive SMS and calls while you're in Japan.</p>
+      <div class="opt-list" id="phoneOpts" role="group" aria-label="Do you have a Japanese mobile number?">
+        <button type="button" class="opt-btn" data-phone="yes" aria-pressed="false">
+          <span class="opt-icon">📱</span>
+          <span class="opt-body"><span class="opt-title">Yes, I have one</span><span class="opt-desc">A Japanese SIM, eSIM or rental phone that receives SMS &amp; calls</span></span>
+          <span class="opt-check">›</span>
+        </button>
+        <button type="button" class="opt-btn" data-phone="no" aria-pressed="false">
+          <span class="opt-icon">✈️</span>
+          <span class="opt-body"><span class="opt-title">No, I don't have one</span><span class="opt-desc">Home-country SIM, or a data-only travel eSIM (no number)</span></span>
+          <span class="opt-check">›</span>
+        </button>
+        <button type="button" class="opt-btn" data-phone="planning" aria-pressed="false">
+          <span class="opt-icon">🛒</span>
+          <span class="opt-body"><span class="opt-title">Planning to get a Japanese number</span><span class="opt-desc">e.g. a voice eSIM with a 070/080/090 number (ID check required)</span></span>
+          <span class="opt-check">›</span>
+        </button>
+      </div>
+      <div class="step-nav">
+        <button type="button" class="btn-back" data-goto="1">← Back</button>
+      </div>
+    </div>
+
+    <!-- STEP 3 -->
+    <div class="panel" id="panel3" hidden>
+      <p class="step-kicker">STEP 3 / 3</p>
+      <h2 class="step-title">How do you want to pay &amp; collect?</h2>
+      <p class="step-help">Pick the option closest to what you'd actually do — the result updates for it.</p>
+      <div class="opt-list" id="payOpts" role="group" aria-label="How do you want to pay and collect?">
+        <button type="button" class="opt-btn" data-pay="card" aria-pressed="false">
+          <span class="opt-icon">💳</span>
+          <span class="opt-body"><span class="opt-title">Overseas credit card, online</span><span class="opt-desc">Pay now from home — e-ticket QR or pickup in Japan</span></span>
+          <span class="opt-check">›</span>
+        </button>
+        <button type="button" class="opt-btn" data-pay="711" aria-pressed="false">
+          <span class="opt-icon">🏪</span>
+          <span class="opt-body"><span class="opt-title">Pay or pick up at 7-Eleven / Lawson in Japan</span><span class="opt-desc">Convenience-store payment or paper ticket pickup</span></span>
+          <span class="opt-check">›</span>
+        </button>
+        <button type="button" class="opt-btn" data-pay="english" aria-pressed="false">
+          <span class="opt-icon">🎫</span>
+          <span class="opt-body"><span class="opt-title">Official English website only</span><span class="opt-desc">I'll only buy from English-language official pages</span></span>
+          <span class="opt-check">›</span>
+        </button>
+      </div>
+      <div class="step-nav">
+        <button type="button" class="btn-back" data-goto="2">← Back</button>
+      </div>
+    </div>
+
+    <!-- RESULT -->
+    <div class="panel result-panel" id="panelResult" hidden>
+      <div class="result-card" id="resultCard">
+        <div class="result-top">
+          <span class="result-kicker">YOUR CHECK RESULT</span>
+          <span class="result-type" id="resultType">—</span>
+        </div>
+        <p class="result-answers" id="resultAnswers"></p>
+        <p class="result-lead" id="resultLead"></p>
+      </div>
+
+      <div class="block-card" id="blockCard">
+        <h3>⛔ Where you'll get blocked</h3>
+        <ul class="block-list" id="blockList"></ul>
+      </div>
+
+      <div class="routes-block" id="routesBlock">
+        <h3>✅ Safe official routes</h3>
+        <p class="routes-hint" id="routesHint">Ranked for your answers. Every link below goes to an official site, official overseas store or authorised seller.</p>
+        <div class="route-list" id="routeList"></div>
+      </div>
+
+      <!-- AFFILIATE SLOT (future): only after a real partnership is approved, insert a clearly labelled
+           "PR / Affiliate" sponsor card here with the tracking link (rel="sponsored nofollow noopener").
+           Never add an affiliate link that has not been approved. -->
+
+      <div id="phoneBlock"></div>
+
+      <div class="resale-card">
+        <h3>⚠️ Never buy marked-up resale tickets</h3>
+        <p>Japan's Ticket Resale Prevention Act (Act No. 103 of 2018, in force since June 2019) bans unauthorised resale above face value — up to 1 year in prison or a ¥1,000,000 fine. Resold tickets (especially QR codes) can be voided at the gate, and venues with ID checks (PokéPark KANTO, USJ, some sumo seats) will refuse entry on the spot.</p>
+      </div>
+
+      <div class="result-actions">
+        <button type="button" class="btn-ghost" id="restartBtn">↺ Check another type</button>
+      </div>
+      <p class="result-note">Checked against official pages in December 2026. Rules, fees and sales methods change — always confirm on the official page before you pay.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="section-block">
+  <div class="wrap">
+    <h2 class="section-title">🔍 3 things to know before you pay</h2>
+    <div class="tip-list">
+      <div class="tip-card">
+        <h3><span class="tip-num">1</span>Start on the artist / venue official page</h3>
+        <p>Promoters announce the authorised overseas sale there — look for "Overseas", "International" or "Inbound" links. If no overseas sale is listed, that show may not have one yet; don't fall for a reseller ad.</p>
+      </div>
+      <div class="tip-card">
+        <h3><span class="tip-num">2</span>A Japanese 070/080/090 number unlocks the member sites</h3>
+        <p>e+ verifies by calling you from a Japanese mobile, and Ticket Pia / Ticketplus use call or SMS codes. A data-only travel eSIM has <strong>no</strong> phone number — a voice eSIM (e.g. Mobal) gives you a real Japanese number, but Japanese law requires an ID check first.</p>
+      </div>
+      <div class="tip-card">
+        <h3><span class="tip-num">3</span>Never buy marked-up resale tickets</h3>
+        <p>Resale above face value without the organiser's consent is illegal in Japan (Act No. 103 of 2018). Resold QR codes can be invalidated, and many venues now match your ID or passport at the gate.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-block">
+  <div class="wrap">
+    <h2 class="section-title">❓ Frequently asked questions</h2>
+    <div class="faq">
+      <details>
+        <summary>Why can't I log in to Lawson Ticket from overseas?</summary>
+        <p>Lawson Ticket's member registration is for residents of Japan only, and member login is not available from overseas (even for accounts made in Japan). Overseas fans can use the "book without registration" option on some general-sale events in the global guide, and pick up / pay at a Lawson store in Japan within the deadline (usually 3 days). Overseas-issued cards may be declined.</p>
+      </details>
+      <details>
+        <summary>Why does e+ (eplus.jp) ask for a Japanese phone number?</summary>
+        <p>e+ requires phone-number verification with a Japanese domestic mobile (070/080/090): you call a verification number from your phone. Its FAQ says that without a Japanese domestic mobile phone you cannot use e+. For events with an overseas sale, use the official overseas sites eplus.tickets (no membership) or e+ International Booking.</p>
+      </details>
+      <details>
+        <summary>What is Ticketplus SMS verification?</summary>
+        <p>Ticketplus (and some other e-ticket apps such as AnyPASS) sends an SMS code to your mobile number when you log in or download your ticket. Overseas numbers often fail, and the app needs a smartphone that can receive SMS. Some shows also re-check your number at the gate.</p>
+      </details>
+      <details>
+        <summary>Is a data-only eSIM enough for ticket sites?</summary>
+        <p>No. A data-only eSIM has no phone number — it cannot receive SMS or calls. A voice eSIM (e.g. Mobal's Japan Voice eSIM) comes with a real 070/080/090 Docomo number, but Japanese law requires an ID check (upload your ID for delivery, or show your passport at a pickup point in Japan), and the eSIM access code is shipped or handed over — not emailed. We can't guarantee every platform accepts every number.</p>
+      </details>
+      <details>
+        <summary>Is it safe to buy from resale sites or people on social media?</summary>
+        <p>No. Under Japan's Ticket Resale Prevention Act (Act No. 103 of 2018), unauthorised resale above face value is illegal — up to 1 year in prison or a ¥1,000,000 fine. Resold tickets can be voided at the gate, and with ID checks (PokéPark KANTO passport scan, USJ QR rules) entry is refused on the spot.</p>
+      </details>
+      <details>
+        <summary>What changed in November–December 2026?</summary>
+        <p>Trip.com started 7-Eleven pickup for selected concert tickets (system live from November 11, 2026; announced December 25, 2026) — show the pickup number to store staff. PokéPark KANTO started passport-number verification for overseas tickets from November 2026. J.League's no-membership English ticket site (QUICK Pia) is now in use at all 20 J1 clubs (November 16, 2026).</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section-block">
+  <div class="wrap">
+    <h2 class="section-title">📊 How this checker works</h2>
+    <table class="about-table">
+      <tr><th>What it does</th><td>Matches your answers (what to book, Japanese phone number, payment &amp; pickup) to the known blockers and the official routes for each category.</td></tr>
+      <tr><th>Sources</th><td>Official FAQ / help pages of Lawson Ticket, e+, Ticket Pia, Ticketplus, PokéPark KANTO, USJ, Ticket Oosumo (Japan Sumo Association / PIA), J.League, Tabelog, Trip.com and Mobal — checked December 2026.</td></tr>
+      <tr><th>Not covered</th><td>Each event's own rules (lottery dates, seat limits, age rules). Always read the event page.</td></tr>
+      <tr><th>Cost</th><td>Free. No account, no email, nothing you type leaves your browser.</td></tr>
+    </table>
+    <p class="about-note">This is an independent guide. We are not affiliated with any ticketing platform, venue, promoter or travel company. Links go to official sites only; this page contains no affiliate links.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <p class="foot-brand">🎫 Japan Ticket &amp; Booking Checker</p>
+  <p>Not affiliated with ticketing platforms, venues or travel companies. Check official event pages for the latest rules.</p>
+  <p>Verified against official pages · December 2026</p>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  var state = { type: null, phone: null, pay: null };
+
+  var TYPE_LABELS = {
+    concert: "Concerts & live shows",
+    park: "Theme parks & museums",
+    sport: "Sumo & sports",
+    restaurant: "Restaurants",
+    multiple: "Multiple / not sure"
+  };
+  var PHONE_LABELS = {
+    yes: "Japanese number: yes",
+    no: "Japanese number: none",
+    planning: "Japanese number: planning"
+  };
+  var PAY_LABELS = {
+    card: "Overseas card, online",
+    "711": "7-Eleven / Lawson pickup",
+    english: "Official English site only"
+  };
+
+  /* ---------- routes data ---------- */
+  var ROUTES = {
+    eventPage: {
+      name: "Official event / artist page",
+      badge: "Check this first",
+      badgeClass: "is-check",
+      desc: "Artist, promoter and venue pages list the authorised overseas seller for each show — often the only place the link is announced.",
+      points: [
+        "Look for an \u201cOverseas\u201d, \u201cInternational\u201d or \u201cInbound\u201d sale link",
+        "If no overseas sale is listed, that show may not have one yet",
+        "Ignore resellers that only appear in search ads"
+      ],
+      url: null,
+      urlLabel: null
+    },
+    eplusTickets: {
+      name: "eplus.tickets",
+      badge: "Official e+ overseas site",
+      badgeClass: "is-official",
+      desc: "e+'s own ticket site for people living outside Japan.",
+      points: [
+        "No membership and no phone verification needed",
+        "Visa, Mastercard, JCB, American Express + Alipay / WeChat Pay",
+        "Only events with an overseas sale are listed — search by artist name"
+      ],
+      url: "https://eplus.tickets/",
+      urlLabel: "eplus.tickets"
+    },
+    eIntl: {
+      name: "e+ International Booking",
+      badge: "Official e+",
+      badgeClass: "is-official",
+      desc: "e+'s overseas booking site for some live events and Streaming+ overseas viewing tickets.",
+      points: [
+        "Line-up varies by event — check both e+ overseas sites",
+        "Pay by Visa / Mastercard or Alipay",
+        "Follow the purchase rules shown on each event page"
+      ],
+      url: "https://ib.eplus.jp/",
+      urlLabel: "ib.eplus.jp"
+    },
+    tripEvents: {
+      name: "Trip.com Events (7-Eleven pickup)",
+      badge: "Authorised seller + 7-Eleven pickup",
+      badgeClass: "is-ok",
+      desc: "Buy tickets in the Trip.com app under \u201cEvents\u201d. Selected concert tickets can now be collected at 7-Eleven stores in Japan.",
+      points: [
+        "Pickup: show the pickup number to store staff — no machine, no payment at the store",
+        "Multilingual pickup guide in the app + a Japanese note for staff",
+        "Started Nov 11, 2026; participating events are being added — check your show is eligible",
+        "Some 7-Eleven stores don't support ticket issuance"
+      ],
+      url: "https://www.trip.com/events/57431-japan-collection/",
+      urlLabel: "trip.com/events"
+    },
+    lawsonNoReg: {
+      name: "Lawson Ticket — book without registration",
+      badge: "Official (limited)",
+      badgeClass: "is-restricted",
+      desc: "Overseas fans can book some general-sale events through the \u201cbook without registration\u201d flow.",
+      points: [
+        "No member login from overseas — use the no-registration option only",
+        "Pay / pick up at a Lawson store in Japan within the deadline (usually 3 days)",
+        "Overseas-issued credit cards may be declined"
+      ],
+      url: "https://l-tike.com/guide/reserve/global/",
+      urlLabel: "l-tike.com/guide/reserve/global"
+    },
+    jpMember: {
+      name: "e+ / Ticket Pia / Ticketplus with your Japanese number",
+      badge: "Your Japanese number unlocks this ✓",
+      badgeClass: "is-ok",
+      desc: "With a 070/080/090 number you can pass the call-back / SMS verification and use the Japanese domestic sites.",
+      points: [
+        "e+ registration: you call a verification number from your Japanese phone",
+        "Ticket Pia: call from the registered number to verify",
+        "Ticketplus / AnyPASS e-tickets: SMS code at login and download — keep the same SIM in the same phone",
+        "Overseas-IP logins at Lawson Ticket are still blocked — log in after you arrive"
+      ],
+      url: "https://eplus.jp/",
+      urlLabel: "eplus.jp"
+    },
+    pokepark: {
+      name: "PokéPark KANTO — Official Web Ticket Store (overseas)",
+      badge: "Official overseas store (JTRweb Ltd.)",
+      badgeClass: "is-official",
+      desc: "The official route for guests living outside Japan — the Japanese official site and app need SMS verification with a Japanese number.",
+      points: [
+        "Application lottery — enter each visitor's name and passport number",
+        "From Nov 2026: scan your original passport at the entrance — the number can't be changed after you apply",
+        "Copies aren't accepted; admission can be refused if the passport doesn't match",
+        "English version of the official PokéPark KANTO app is available outside Japan"
+      ],
+      url: "https://ticket-en.pokepark-kanto.co.jp/",
+      urlLabel: "ticket-en.pokepark-kanto.co.jp"
+    },
+    usjStore: {
+      name: "USJ — Official Web Ticket Store (English)",
+      badge: "Official (JTRweb Ltd.)",
+      badgeClass: "is-official",
+      desc: "Studio Pass and Express Pass in English — tickets arrive as QR codes you show at the gate.",
+      points: [
+        "Express Pass is a separate ticket — you still need a Studio Pass (1-Day) for entry",
+        "Express Pass sales open about 2 months before the date and sell out",
+        "Show the whole ticket screen (not just the QR) at the Express entrance",
+        "No ticket sales at the park gate; resold QR codes are voided"
+      ],
+      url: "https://www.usjticketing.com/",
+      urlLabel: "usjticketing.com"
+    },
+    usjAgencies: {
+      name: "USJ — authorised travel agencies (Klook, Trip.com, JTB, HIS, Traveloka, tiket.com)",
+      badge: "Authorised sellers",
+      badgeClass: "is-ok",
+      desc: "USJ names these agencies as official sellers — handy if the official store rejects your card.",
+      points: [
+        "Klook and Trip.com accept overseas cards easily and send the QR instantly",
+        "Check the agency's own date-change and cancellation rules",
+        "Skip any resale or \u201cdiscount\u201d ticket — resold QR codes are voided"
+      ],
+      url: "https://www.klook.com/",
+      urlLabel: "klook.com"
+    },
+    museums: {
+      name: "Museums &amp; attractions — official venue page first",
+      badge: "Official venue / authorised sellers",
+      badgeClass: "is-check",
+      desc: "Start on the museum or attraction's own website and follow the ticket link listed there (Klook, KKday, Trip.com and GetYourGuide are common official partners).",
+      points: [
+        "Look for \u201cTickets\u201d on the official venue page for the English link",
+        "Timed-entry tickets are usually cheaper online than at the door",
+        "QR e-tickets let you skip the ticket line"
+      ],
+      url: null,
+      urlLabel: null
+    },
+    oosumoEN: {
+      name: "Ticket Oosumo English (Grand Sumo)",
+      badge: "Official — Japan Sumo Association / PIA",
+      badgeClass: "is-official",
+      desc: "The official English sumo ticket site: guest checkout, no membership, no Japanese phone needed.",
+      points: [
+        "Credit card only; ¥2,000 service fee per ticket",
+        "Collect paper tickets at 7-Eleven in Japan (bring your ticket number)",
+        "Box and chair seats only — no ringside seats on the English site",
+        "Tickets go on sale about a month before each tournament and sell out: Jan 2027 is already sold out; Mar 2027 (Osaka) goes on sale Feb 6, 2027"
+      ],
+      url: "https://sumo.pia.jp/en/",
+      urlLabel: "sumo.pia.jp/en"
+    },
+    jleagueEN: {
+      name: "J.League — English club ticket pages (QUICK Pia)",
+      badge: "Official J.League",
+      badgeClass: "is-official",
+      desc: "No-membership, English-language ticket pages for all 20 J1 clubs (36 of 60 J.League clubs).",
+      points: [
+        "No account and no Japanese phone number needed",
+        "Credit card payment supported since September 2026",
+        "E-ticket goes straight into your phone wallet"
+      ],
+      url: "https://www.jleague.jp/en/special/clubtickets-lp",
+      urlLabel: "jleague.jp/en/special/clubtickets-lp"
+    },
+    oosumoJP: {
+      name: "Ticket Oosumo Japanese site (with your Japanese number)",
+      badge: "Needs Japanese number ✓",
+      badgeClass: "is-ok",
+      desc: "The Japanese site adds advance lotteries and QR tickets, but needs a free account with phone verification.",
+      points: [
+        "Account registration and purchase need a Japanese mobile number",
+        "Advance lottery sales and QR tickets are only here",
+        "Ringside and top box seats are sold only on the Japanese site"
+      ],
+      url: "https://sumo.pia.jp/",
+      urlLabel: "sumo.pia.jp"
+    },
+    tabelog: {
+      name: "Tabelog (English / multilingual)",
+      badge: "Official reservation site",
+      badgeClass: "is-official",
+      desc: "Online reservations at restaurants with the \u201cOnline reservation\u201d label on Tabelog's English site or app.",
+      points: [
+        "Sign up / log in with an email verification code — no SMS or Japanese number needed",
+        "Allow emails from @tabelog.com (check spam and domain filters)",
+        "¥440 per-person system fee and a card are required; your phone number can be non-Japanese (country code selectable)",
+        "You pay for the meal at the restaurant"
+      ],
+      url: "https://tabelog.com/en/",
+      urlLabel: "tabelog.com/en"
+    },
+    concierge: {
+      name: "Hotel front desk / concierge",
+      badge: "Best for phone-only restaurants",
+      badgeClass: "is-check",
+      desc: "Many popular restaurants only take bookings by phone in Japanese — ask your hotel's front desk or concierge to call for you.",
+      points: [
+        "Especially useful for counters and kaiseki places",
+        "Ask at check-in, or email the hotel a few days ahead",
+        "Have 2–3 date/time options ready"
+      ],
+      url: null,
+      urlLabel: null
+    }
+  };
+
+  var PHONE_CARD = {
+    name: "Mobal Japan Voice eSIM",
+    badge: "Real Japanese 070/080/090 number",
+    badgeClass: "is-official",
+    desc: "A voice eSIM on the Docomo network with a real Japanese 070, 080 or 090 number — it can receive SMS and calls, including verification codes.",
+    points: [
+      "Japanese law requires ID verification: upload your ID (delivery) or show your passport at a pickup point in Japan",
+      "The eSIM access code is shipped or handed over at pickup — it is not emailed",
+      "Incoming SMS and calls are free; the number is assigned once the eSIM is activated",
+      "Not guaranteed: some platforms may reject some numbers or require a call / SMS sent from the number"
+    ],
+    url: "https://www.mobal.com/japan-esims/",
+    urlLabel: "mobal.com/japan-esims",
+    note: "A data-only travel eSIM has NO phone number and will not pass SMS verification."
+  };
+
+  /* ---------- DOM refs ---------- */
+  var panels = {
+    1: document.getElementById("panel1"),
+    2: document.getElementById("panel2"),
+    3: document.getElementById("panel3"),
+    4: document.getElementById("panelResult")
+  };
+  var progressSteps = document.querySelectorAll(".p-step");
+  var checkSection = document.getElementById("check");
+  var progressEl = document.getElementById("progress");
+
+  var resultType = document.getElementById("resultType");
+  var resultAnswers = document.getElementById("resultAnswers");
+  var resultLead = document.getElementById("resultLead");
+  var blockList = document.getElementById("blockList");
+  var routeList = document.getElementById("routeList");
+  var phoneBlock = document.getElementById("phoneBlock");
+  var routesHint = document.getElementById("routesHint");
+
+  function esc(s){
+    return String(s).replace(/[&<>"]/g, function(c){
+      return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c];
+    });
+  }
+
+  function currentStep(){
+    for (var k = 1; k <= 4; k++){
+      if (!panels[k].hidden) return k;
+    }
+    return 1;
+  }
+
+  function setProgress(step){
+    for (var i = 0; i < progressSteps.length; i++){
+      var el = progressSteps[i];
+      var n = parseInt(el.getAttribute("data-step"), 10);
+      el.classList.remove("is-current", "is-done");
+      if (n === step) el.classList.add("is-current");
+      else if (n < step) el.classList.add("is-done");
+    }
+  }
+
+  function goTo(step, doScroll){
+    for (var k = 1; k <= 4; k++){
+      panels[k].hidden = (k !== step);
+    }
+    if (step === 4) renderResult();
+    setProgress(step);
+    if (doScroll && progressEl && progressEl.scrollIntoView){
+      try { progressEl.scrollIntoView({behavior:"smooth", block:"start"}); } catch(e){ progressEl.scrollIntoView(); }
+    }
+  }
+
+  /* ---------- option selection ---------- */
+  function bindOptions(containerId, attr, key, nextStep){
+    var container = document.getElementById(containerId);
+    var btns = container.querySelectorAll(".opt-btn");
+    for (var i = 0; i < btns.length; i++){
+      (function(btn){
+        btn.addEventListener("click", function(){
+          state[key] = btn.getAttribute(attr);
+          for (var j = 0; j < btns.length; j++){
+            btns[j].setAttribute("aria-pressed", btns[j] === btn ? "true" : "false");
+          }
+          setTimeout(function(){ goTo(nextStep, true); }, 180);
+        });
+      })(btns[i]);
+    }
+  }
+  bindOptions("typeOpts", "data-type", "type", 2);
+  bindOptions("phoneOpts", "data-phone", "phone", 3);
+  bindOptions("payOpts", "data-pay", "pay", 4);
+
+  var backBtns = document.querySelectorAll(".btn-back");
+  for (var b = 0; b < backBtns.length; b++){
+    (function(btn){
+      btn.addEventListener("click", function(){
+        goTo(parseInt(btn.getAttribute("data-goto"), 10), true);
+      });
+    })(backBtns[b]);
+  }
+
+  /* clicking a completed step in the progress bar goes back */
+  for (var p = 0; p < progressSteps.length; p++){
+    (function(el){
+      el.addEventListener("click", function(){
+        var n = parseInt(el.getAttribute("data-step"), 10);
+        if (el.classList.contains("is-done") || el.classList.contains("is-current")){
+          if (n === 1) { goTo(1, true); }
+          else if (n === 2 && state.type) { goTo(2, true); }
+          else if (n === 3 && state.type && state.phone) { goTo(3, true); }
+          else if (n === 4 && state.pay) { goTo(4, true); }
+        }
+      });
+    })(progressSteps[p]);
+  }
+
+  var restartBtn = document.getElementById("restartBtn");
+  restartBtn.addEventListener("click", function(){
+    state = { type: null, phone: null, pay: null };
+    var all = document.querySelectorAll(".opt-btn");
+    for (var i = 0; i < all.length; i++) all[i].setAttribute("aria-pressed", "false");
+    goTo(1, true);
+  });
+
+  /* ---------- result builders ---------- */
+  function buildBlockers(){
+    var b = [];
+    var phone = state.phone;
+    var type = state.type;
+    var pay = state.pay;
+
+    if (phone !== "yes"){
+      b.push("<strong>e+ (eplus.jp)</strong> — membership needs phone verification by calling from a Japanese mobile number. e+ says that without a Japanese domestic phone you cannot use the domestic site.");
+      b.push("<strong>Ticket Pia &amp; Ticketplus e-tickets</strong> — verification is a call from your registered number or an SMS code. Calls from overseas numbers fail and SMS often doesn't arrive.");
+      b.push("<strong>Lawson Ticket</strong> — member registration is for residents of Japan only, and member login is blocked from overseas (some general sales can be booked \u201cwithout registration\u201d).");
+    }
+    if (phone === "planning"){
+      b.push("<strong>Voice eSIM timing</strong> — the 070/080/090 number is only assigned after the eSIM is activated, and ID verification comes first. Don't expect to pass verification until your number is live.");
+    }
+    if (phone === "yes"){
+      b.push("<strong>Overseas-IP logins</strong> — Lawson Ticket member login is still blocked from overseas. Log in after you arrive in Japan, or use the no-registration flow.");
+      b.push("<strong>Card checks</strong> — most Japanese ticket sites now require 3-D Secure 2.0, and some decline overseas-issued cards.");
+    }
+
+    if (type === "concert"){
+      b.push("<strong>Lottery &amp; advance sales</strong> — most popular concerts sell by lottery or member-only presale before the general sale; those need a member account (Japanese phone).");
+      b.push("<strong>E-ticket apps at the gate</strong> — many shows use Ticketplus, AnyPASS or MOALA Ticket, which re-check your phone by SMS or call at download / entry.");
+      b.push("<strong>Overseas-issued cards</strong> — Lawson Ticket warns overseas cards may not be accepted; e+ requires 3-D Secure 2.0.");
+    } else if (type === "park"){
+      b.push("<strong>PokéPark KANTO</strong> — the Japanese official site and app need SMS verification with a Japanese number, so overseas guests must use the separate Official Web Ticket Store (JTRweb Ltd.).");
+      b.push("<strong>PokéPark KANTO passport check</strong> — from November 2026 the passport number you enter cannot be changed after you apply; bring the original passport or you may be refused entry.");
+      b.push("<strong>USJ</strong> — no ticket sales at the park gate, and QR codes bought from resellers are voided.");
+    } else if (type === "sport"){
+      b.push("<strong>Ticket Oosumo (Grand Sumo)</strong> — the Japanese site needs a member account and phone verification; the English site is guest checkout, card only, with 7-Eleven pickup in Japan. Ringside seats are not sold on the English site.");
+      b.push("<strong>J.League &amp; other clubs</strong> — Japanese club ticket sites need an account; use the club's English QUICK Pia page instead.");
+    } else if (type === "restaurant"){
+      b.push("<strong>Phone-only bookings</strong> — many popular restaurants only take reservations by phone in Japanese, or on Japanese sites that require a phone number.");
+      b.push("<strong>Tabelog bookings</strong> — online reservations need an account (email code) and a card; confirmation emails from @tabelog.com are easy to miss if you use a domain filter.");
+    } else if (type === "multiple"){
+      b.push("<strong>e+ / Lawson Ticket member sites</strong> — domestic member registration needs a Japanese phone, and Lawson member login is blocked from overseas.");
+      b.push("<strong>PokéPark KANTO</strong> — Japanese official site needs SMS verification; overseas guests must use the Official Web Ticket Store (passport number check from Nov 2026).");
+      b.push("<strong>USJ</strong> — no ticket sales at the gate; resold QR codes are voided.");
+      b.push("<strong>Grand Sumo</strong> — the Japanese site needs a member account; use Ticket Oosumo English (guest checkout, 7-Eleven pickup).");
+      b.push("<strong>Phone-only restaurants</strong> — many restaurants only take reservations by phone in Japanese.");
+    }
+
+    if (pay === "card"){
+      b.push("<strong>3-D Secure 2.0</strong> — required by most Japanese ticket sites. If your card fails, try another card or an authorised seller (eplus.tickets, Trip.com, Klook).");
+    } else if (pay === "711"){
+      if (type === "park"){
+        b.push("<strong>No convenience-store pickup for theme parks</strong> — PokéPark KANTO and USJ tickets are e-tickets / QR codes, not 7-Eleven or Lawson pickup.");
+      } else if (type === "restaurant"){
+        b.push("<strong>Tabelog is card-based</strong> — you pay for the meal at the restaurant; the card is only for the ¥440-per-person system fee and any cancellation fee. There is no 7-Eleven or Lawson payment.");
+      } else {
+        b.push("<strong>Convenience-store rules</strong> — 7-Eleven pickup works for Ticket Oosumo English and selected Trip.com concert tickets. Lawson store payment must be made at a Lawson in Japan within the deadline (usually 3 days) — overseas payment isn't possible.");
+      }
+    } else if (pay === "english"){
+      b.push("<strong>English-only listings</strong> — only events with an overseas sale appear on English pages, and seat types can be limited (e.g. no ringside seats on Ticket Oosumo English).");
+      b.push("<strong>Fewer events</strong> — many domestic shows never open an English sale; you can still use the official overseas sites above to check.");
+    }
+
+    return b;
+  }
+
+  function buildRouteOrder(){
+    var type = state.type, phone = state.phone, pay = state.pay;
+    var order;
+
+    if (type === "concert"){
+      if (pay === "711") order = ["tripEvents", "lawsonNoReg", "eplusTickets", "eIntl", "eventPage"];
+      else if (pay === "english") order = ["eplusTickets", "eIntl", "tripEvents", "lawsonNoReg", "eventPage"];
+      else order = ["eplusTickets", "tripEvents", "eIntl", "lawsonNoReg", "eventPage"];
+      if (phone === "yes") order.unshift("jpMember");
+    } else if (type === "park"){
+      order = ["pokepark", "usjStore", "usjAgencies", "museums"];
+    } else if (type === "sport"){
+      order = ["oosumoEN", "jleagueEN"];
+      if (phone === "yes") order.push("oosumoJP");
+    } else if (type === "restaurant"){
+      order = ["tabelog", "concierge"];
+    } else {
+      if (pay === "711") order = ["tripEvents", "oosumoEN", "lawsonNoReg", "eplusTickets", "pokepark", "usjStore", "jleagueEN", "tabelog"];
+      else if (pay === "english") order = ["eplusTickets", "tripEvents", "pokepark", "usjStore", "oosumoEN", "jleagueEN", "tabelog"];
+      else order = ["eplusTickets", "tripEvents", "pokepark", "usjStore", "oosumoEN", "jleagueEN", "tabelog"];
+      if (phone === "yes") order.unshift("jpMember");
+    }
+    return order;
+  }
+
+  function routeCardHTML(key, index){
+    var r = ROUTES[key];
+    var cls = index === 0 ? "route-card is-top" : "route-card";
+    var h = '<article class="' + cls + '" data-route="' + key + '">';
+    h += '<div class="route-top"><h4 class="route-name">' + r.name + '</h4>';
+    h += '<span class="route-badge ' + (r.badgeClass || "") + '">' + r.badge + '</span></div>';
+    h += '<p class="route-desc">' + r.desc + '</p>';
+    h += '<ul class="route-points">';
+    for (var i = 0; i < r.points.length; i++){
+      h += '<li>' + r.points[i] + '</li>';
+    }
+    h += '</ul>';
+    if (r.url){
+      h += '<a class="route-cta" href="' + r.url + '" target="_blank" rel="noopener">Open official page ↗</a>';
+      h += '<p class="route-url">' + esc(r.urlLabel || r.url) + '</p>';
+    }
+    h += '</article>';
+    return h;
+  }
+
+  function phoneCardHTML(){
+    var p = PHONE_CARD;
+    var h = '<div class="phone-card" id="phoneCard">';
+    h += '<h3>📞 ' + p.name + '</h3>';
+    h += '<span class="route-badge ' + p.badgeClass + '">' + p.badge + '</span>';
+    h += '<p class="route-desc">' + p.desc + '</p>';
+    h += '<ul class="route-points">';
+    for (var i = 0; i < p.points.length; i++) h += '<li>' + p.points[i] + '</li>';
+    h += '</ul>';
+    h += '<a class="route-cta" href="' + p.url + '" target="_blank" rel="noopener">Open official page ↗</a>';
+    h += '<p class="route-url">' + esc(p.urlLabel) + '</p>';
+    h += '<p class="note">' + p.note + '</p>';
+    h += '</div>';
+    return h;
+  }
+
+  function renderResult(){
+    var type = state.type, phone = state.phone, pay = state.pay;
+
+    resultAnswers.textContent = TYPE_LABELS[type] + "  ·  " + PHONE_LABELS[phone] + "  ·  " + PAY_LABELS[pay];
+
+    var pill, lead;
+    resultType.classList.remove("is-low", "is-high");
+    if (phone === "yes"){
+      pill = "MOST ROUTES OPEN";
+      resultType.classList.add("is-low");
+      lead = "Your Japanese number unlocks e+, Ticket Pia and Ticketplus verification. The remaining traps are overseas-IP logins and card checks — here is what to do.";
+    } else if (type === "concert"){
+      pill = "HIGH BLOCK RISK";
+      resultType.classList.add("is-high");
+      lead = phone === "planning"
+        ? "Until your Japanese number is active, the domestic member sites won't let you in. Use the official overseas sites below, and keep your eSIM plan in mind."
+        : "Without a Japanese 070/080/090 number the domestic member sites won't let you in. Skip them and use the official overseas routes below.";
+    } else if (type === "sport"){
+      pill = "MEDIUM–HIGH BLOCK RISK";
+      resultType.classList.add("is-high");
+      lead = phone === "planning"
+        ? "Until your Japanese number is active, use the official English sumo and J.League pages below — both work without a Japanese number."
+        : "Grand Sumo's Japanese site needs a member account, but the official English sumo site and J.League English pages work without a Japanese number.";
+    } else if (type === "park"){
+      pill = "SOME ROUTES BLOCKED";
+      lead = phone === "planning"
+        ? "Until your Japanese number is active, use the official overseas stores below — they are the intended route for guests living outside Japan."
+        : "The Japanese official sites ask for a Japanese phone — use the official overseas stores below, which are built for guests living outside Japan.";
+    } else if (type === "restaurant"){
+      pill = "SOME ROUTES BLOCKED";
+      lead = phone === "planning"
+        ? "Until your Japanese number is active, Tabelog's email-code booking and your hotel concierge are the easiest routes."
+        : "Tabelog's online booking works with an email code and a non-Japanese phone number — the real blocker is restaurants that only take phone calls in Japanese.";
+    } else {
+      pill = "SOME ROUTES BLOCKED";
+      lead = phone === "planning"
+        ? "You're planning a Japanese number — until it's active, use the official overseas routes below for each category."
+        : "Japanese member sites will block you without a Japanese number — but every category below has an official route that works from overseas.";
+    }
+    resultType.textContent = pill;
+    resultLead.textContent = lead;
+
+    /* blockers */
+    var blockers = buildBlockers();
+    var bh = "";
+    for (var i = 0; i < blockers.length; i++){
+      bh += "<li>" + blockers[i] + "</li>";
+    }
+    blockList.innerHTML = bh;
+
+    /* routes */
+    var order = buildRouteOrder();
+    var rh = "";
+    for (var j = 0; j < order.length; j++){
+      rh += routeCardHTML(order[j], j);
+    }
+    routeList.innerHTML = rh;
+
+    if (pay === "711" && (type === "concert" || type === "multiple")){
+      routesHint.textContent = "Ranked for 7-Eleven / Lawson pickup: pickup-friendly routes come first. Every link goes to an official site or authorised seller.";
+    } else if (pay === "english"){
+      routesHint.textContent = "Ranked for English-only buying: English official pages come first. Every link goes to an official site or authorised seller.";
+    } else if (phone === "yes"){
+      routesHint.textContent = "Ranked for your answers: the Japanese-number route comes first, followed by the official overseas routes.";
+    } else {
+      routesHint.textContent = "Ranked for your answers. Every link below goes to an official site, official overseas store or authorised seller.";
+    }
+
+    /* phone card */
+    if (phone === "yes"){
+      phoneBlock.innerHTML = "";
+    } else {
+      phoneBlock.innerHTML = phoneCardHTML();
+    }
+  }
+
+  /* expose a tiny hook for automated tests (read-only state snapshot) */
+  window.__jtcState = function(){ return { type: state.type, phone: state.phone, pay: state.pay }; };
+})();
+</script>
+</body>
+</html>

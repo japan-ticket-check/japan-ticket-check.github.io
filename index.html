@@ -270,6 +270,42 @@ section[id],div[id]{scroll-margin-top:64px}
 .result-actions{display:flex;gap:8px;margin-top:14px}
 .result-note{margin:12px 0 0;font-size:11px;color:var(--ink-2);line-height:1.6}
 
+/* ---------- affiliate PR card (result screen) ---------- */
+.pr-card{
+  margin-top:12px;padding:12px 14px 11px;border-radius:var(--radius);
+  background:var(--card);border:1.5px solid rgba(227,161,31,.55);
+  box-shadow:var(--shadow-sm);
+}
+.pr-label{
+  display:inline-block;margin:0 0 6px;padding:2px 8px;border-radius:999px;
+  font-size:9.5px;font-weight:800;letter-spacing:.02em;line-height:1.5;
+  color:var(--gold-ink);background:var(--gold-soft);border:1px solid rgba(227,161,31,.45);
+}
+.pr-title{margin:0 0 2px;font-size:15px;font-weight:900;letter-spacing:-.01em;line-height:1.35}
+.pr-desc{margin:0 0 9px;font-size:12px;color:var(--ink-2);line-height:1.5}
+.pr-links{display:flex;flex-direction:column;gap:7px}
+.pr-btn{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;
+  min-height:46px;padding:8px 12px;border-radius:12px;text-decoration:none;
+  font-size:13.5px;font-weight:900;letter-spacing:.01em;line-height:1.3;
+  background:var(--accent);color:#fff;
+}
+.pr-btn:active{transform:translateY(1px)}
+.pr-btn .pr-go{flex:none;font-size:16px;line-height:1}
+.pr-sub{display:block;margin-top:1px;font-size:10.5px;font-weight:700;opacity:.85}
+.pr-btn.is-gold{background:linear-gradient(180deg,#ffc247,#eda414);color:#3a2500;box-shadow:0 4px 12px rgba(190,120,10,.22)}
+.pr-esim-row{display:flex;gap:7px}
+.pr-btn.is-outline{
+  flex:1;min-width:0;min-height:48px;justify-content:center;text-align:center;
+  padding:7px 6px;font-size:12.5px;
+  background:var(--card-2);color:var(--accent);border:1.5px solid var(--accent);
+}
+.pr-note{margin:8px 0 0;font-size:10.5px;color:var(--ink-2);line-height:1.55}
+@media (prefers-color-scheme: dark){
+  .pr-btn{color:#0d1630}
+  .pr-btn.is-gold{color:#3a2500}
+}
+
 /* ---------- tips / faq / about ---------- */
 .section-block{padding:20px 0 4px}
 .section-title{margin:0 0 10px;font-size:19px;font-weight:900;letter-spacing:-.01em}
@@ -514,6 +550,28 @@ section[id],div[id]{scroll-margin-top:64px}
         <p class="result-lead" id="resultLead"></p>
       </div>
 
+      <!-- PR CTA (Travelpayouts approved programs: Klook / Saily / Airalo; SubIDs jtc-klook-res / jtc-saily-res / jtc-airalo-res) -->
+      <div class="pr-card" id="prCard" aria-label="Affiliate offers">
+        <p class="pr-label">Affiliate · We may earn a commission at no extra cost to you</p>
+        <h3 class="pr-title">🎟️ Backup booking &amp; travel data</h3>
+        <p class="pr-desc">An alternative when official sites decline overseas cards or sell out — plus mobile data for your trip in Japan.</p>
+        <div class="pr-links">
+          <a class="pr-btn is-gold" href="https://tp.media/r?campaign_id=137&amp;marker=833388&amp;p=4110&amp;sub_id=jtc-klook-res&amp;trs=628848&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Fattractions%2Fjapan%2Fg12%2F" target="_blank" rel="sponsored noopener noreferrer">
+            <span>Check availability on Klook<span class="pr-sub">Japan attraction tickets, tours &amp; passes</span></span>
+            <span class="pr-go">→</span>
+          </a>
+          <div class="pr-esim-row">
+            <a class="pr-btn is-outline" href="https://tp.media/r?campaign_id=629&amp;marker=833388&amp;p=8979&amp;sub_id=jtc-saily-res&amp;trs=628848&amp;u=https%3A%2F%2Fsaily.com%2Fesim-japan%2F" target="_blank" rel="sponsored noopener noreferrer">
+              <span>Saily eSIM<span class="pr-sub">Data plans →</span></span>
+            </a>
+            <a class="pr-btn is-outline" href="https://tp.media/r?campaign_id=541&amp;marker=833388&amp;p=8310&amp;sub_id=jtc-airalo-res&amp;trs=628848&amp;u=https%3A%2F%2Fwww.airalo.com%2Fjapan-esim" target="_blank" rel="sponsored noopener noreferrer">
+              <span>Airalo eSIM<span class="pr-sub">Data plans →</span></span>
+            </a>
+          </div>
+        </div>
+        <p class="pr-note">Data-only eSIMs give you mobile data only — no Japanese phone number, so they cannot receive SMS or calls for ticket-site phone verification.</p>
+      </div>
+
       <div class="block-card" id="blockCard">
         <h3>⛔ Where you'll get blocked</h3>
         <ul class="block-list" id="blockList"></ul>
@@ -525,9 +583,9 @@ section[id],div[id]{scroll-margin-top:64px}
         <div class="route-list" id="routeList"></div>
       </div>
 
-      <!-- AFFILIATE SLOT (future): only after a real partnership is approved, insert a clearly labelled
-           "PR / Affiliate" sponsor card here with the tracking link (rel="sponsored nofollow noopener").
-           Never add an affiliate link that has not been approved. -->
+      <!-- AFFILIATE SLOT: the clearly labelled PR card is now #prCard right under #resultCard.
+           Only approved partnerships go here (currently Travelpayouts Klook / Saily / Airalo).
+           Mobal: swap its official link for the affiliate link only after the partnership is approved. -->
 
       <div id="phoneBlock"></div>
 
